@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pfpost"
+version = "1.0.0"
+description = "Exchangeable dependence models for finished realizations of porosity and shale volume"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Juan Lee" }]
+dependencies = ["numpy", "scipy", "scikit-learn", "quantile-forest", "pyvinecopulib"]
+
+[project.optional-dependencies]
+neural = ["torch", "tabpfn"]
+
+[tool.setuptools]
+packages = ["pfpost"]

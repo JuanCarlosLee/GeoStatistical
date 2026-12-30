@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper below and the version of the code.
+title: "postprocessing: exchangeable dependence models for finished geostatistical realizations"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Lee
+    given-names: Juan
+    orcid: https://orcid.org/0009-0004-7051-942X
+preferred-citation:
+  type: article
+  title: "Exchangeable dependence models for geostatistical property modeling: a field and synthetic benchmark"
+  journal: Computers & Geosciences
+  status: submitted
+  authors:
+    - family-names: Lee
+      given-names: Juan
+      orcid: https://orcid.org/0009-0004-7051-942X
+    - family-names: Lee
+      given-names: Kyungbook
+    - family-names: Jun
+      given-names: Jaeho
+    - family-names: Paik
+      given-names: Seik
+    - family-names: Cho
+      given-names: Yongchae

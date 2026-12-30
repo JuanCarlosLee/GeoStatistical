@@ -1,0 +1,56 @@
+grid (60, 25, 40), 180 hard cells in 3 virtual wells
+configurations selected by cross-validation:
+  PF-KDE: {'mult': 1.0, 'third': False}, CRPS 0.0337 (worst candidate 0.0440)
+  PF-KDE-struct: {'mult': 0.75, 'third': True}, CRPS 0.0276 (worst candidate 0.0444)
+  PF-QRF: {'leaf': 10, 'mf': 3}, CRPS 0.0358 (worst candidate 0.0468)
+  PF-QRF-struct: {'leaf': 3, 'mf': 2}, CRPS 0.0304 (worst candidate 0.0457)
+T2, seed 1: 46 s
+T2, seed 2: 46 s
+T1, seed 1: 48 s
+T1, seed 2: 47 s
+T0, seed 1: 48 s
+T0, seed 2: 47 s
+
+T2 (mixing), 2 truth(s), differences from CoSGS
+                              energy score                     difference (%) by distance   correlation in a class
+method              mean  diff. (%)  better in         p    0-400 m  400-800 m    > 800 m        realized    error
+SGS               0.8994      +1.13        0/2                +0.42      +1.21      +1.44           -0.05     0.70
+CoSGS             0.8894                                                                            -0.77     0.02
+CoSGS-rev         0.8911      +0.20        0/2                +0.29      +0.38      -0.27           -0.78     0.02
+PF-LinG-struct    0.8879      -0.16        2/2                -0.91      +0.01      -0.04           -0.73     0.03
+PF-LinG           0.8853      -0.46        2/2                -1.18      -0.54      +0.23           -0.65     0.14
+PF-KDE            0.8836      -0.65        2/2                -1.39      -0.75      +0.09           -0.54     0.23
+PF-KDE-struct     0.8867      -0.30        2/2                -0.94      -0.24      -0.01           -0.60     0.16
+PF-QRF            0.8865      -0.32        2/2                -1.05      -0.32      +0.18           -0.65     0.14
+PF-QRF-struct     0.8883      -0.12        1/2                -0.48      -0.14      +0.18           -0.68     0.09
+hard cells                                                                                          -0.76
+
+T1 (linear), 2 truth(s), differences from CoSGS
+                              energy score                     difference (%) by distance   correlation in a class
+method              mean  diff. (%)  better in         p    0-400 m  400-800 m    > 800 m        realized    error
+SGS               0.8585      +0.09        1/2                -0.29      +0.13      +0.25           -0.06     0.49
+CoSGS             0.8578                                                                            -0.57     0.05
+CoSGS-rev         0.8578      +0.01        1/2                -0.15      +0.01      +0.10           -0.57     0.05
+PF-LinG-struct    0.8568      -0.12        1/2                -0.27      -0.16      +0.06           -0.52     0.02
+PF-LinG           0.8579      +0.01        1/2                -0.13      -0.00      +0.14           -0.52     0.16
+PF-KDE            0.8589      +0.13        1/2                +0.27      +0.07      +0.16           -0.43     0.22
+PF-KDE-struct     0.8572      -0.06        1/2                +0.11      -0.10      -0.08           -0.43     0.13
+PF-QRF            0.8580      +0.03        1/2                +0.03      -0.04      +0.18           -0.45     0.22
+PF-QRF-struct     0.8567      -0.13        1/2                +0.18      -0.27      -0.03           -0.49     0.11
+hard cells                                                                                          -0.54
+
+T0 (independent), 2 truth(s), differences from CoSGS
+                              energy score                     difference (%) by distance   correlation in a class
+method              mean  diff. (%)  better in         p    0-400 m  400-800 m    > 800 m        realized    error
+SGS               0.8427      -0.15        1/2                -0.55      -0.13      +0.09           -0.00     0.22
+CoSGS             0.8439                                                                             0.08     0.06
+CoSGS-rev         0.8442      +0.03        1/2                -0.35      +0.03      +0.29            0.08     0.06
+PF-LinG-struct    0.8441      +0.02        1/2                -0.40      +0.07      +0.18            0.06     0.02
+PF-LinG           0.8440      +0.01        1/2                -0.26      -0.04      +0.29            0.08     0.18
+PF-KDE            0.8446      +0.08        1/2                +0.14      -0.01      +0.24            0.03     0.20
+PF-KDE-struct     0.8440      +0.01        1/2                +0.16      -0.01      -0.06            0.06     0.10
+PF-QRF            0.8451      +0.14        1/2                -0.25      +0.16      +0.36            0.02     0.21
+PF-QRF-struct     0.8447      +0.09        1/2                +0.61      -0.12      +0.17            0.04     0.12
+hard cells                                                                                           0.07
+
+finished in 210 s, results in synthetic/out

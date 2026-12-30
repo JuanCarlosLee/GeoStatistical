@@ -1,0 +1,31 @@
+1. data
+   48000 cells (40, 30, 40), 120 hard cells in 3 wells, 20 realizations
+
+2. one realization with LinG-struct (tails of the histograms as in the realizations)
+structure facies    cells  hard | corr hard  before   after | edist before   after | outside
+        1      1     6573    22 |     -0.89   -0.13   -0.91 |        0.022   0.010 |     0 %
+        1      2     7827    14 |     -0.59   -0.03   -0.63 |        0.032   0.008 |     0 %
+        2      1     8397    24 |     -0.72   -0.13   -0.79 |        0.030   0.014 |     0 %
+        2      2     9603    21 |     -0.90   -0.22   -0.94 |        0.018   0.008 |     0 %
+        3      1     8104    25 |     -0.80   -0.20   -0.82 |        0.015   0.004 |     0 %
+        3      2     7496    14 |     -0.33   -0.15   -0.46 |        0.013   0.008 |     0 %
+largest difference at the hard cells before they are set to their values: 5.7e-05
+
+3. configuration of the KDE model by cross-validation over blocks of eight cells (16 m)
+   third input depth: {'mult': 0.75, 'third': True}, CRPS 0.0918 (worst candidate 0.1012)
+   third input structure: {'mult': 0.75, 'third': True}, CRPS 0.0410 (worst candidate 0.1011)
+
+4. other models, scored against the truth at 3000 cells (lower is better)
+   independent simulation     0.8024
+   LinG-struct                0.8008 (-0.2 %), 0.1 s per realization
+   KDE, depth                 0.8735 (+8.9 %), 0.4 s per realization
+   KDE, structure             0.8001 (-0.3 %), 0.2 s per realization
+   own model (LinearLogit)    0.8009 (-0.2 %), 0.1 s per realization
+
+5. P10, P50 and P90 of shale volume over 20 realizations: example/out/quantiles.npz
+
+6. files for the command line, and step 2 from the command line
+   python -m pfpost --grid example/out/grid.npz --hard example/out/hard.csv --realization example/out/r01.npz --out example/out/cli --range-h 600 --range-v 12 --nugget 0.2 --model spherical --config '{"tail": 0.05}'
+
+7. figure: example/out/tutorial.png
+finished in 32 s

@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+build/
+.venv/
+
+# compiled code, results and the weights of TabPFN
+synthetic/seqsim.so
+synthetic/seqsim.dylib
+synthetic/seqsim.dll
+synthetic/out/
+example/out/
+weights/
