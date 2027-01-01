@@ -31,8 +31,8 @@ the post-processing.*
 Python 3.11 or later is needed. The code was tested with Python 3.11 under Ubuntu 24.04.
 
 ```bash
-git clone <address of this repository>
-cd <folder of the repository>
+git clone https://github.com/JuanCarlosLee/GeoStatistical.git
+cd GeoStatistical
 python3.11 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 python tests/test_pfpost.py          # optional, two minutes
